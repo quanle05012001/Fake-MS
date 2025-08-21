@@ -1,0 +1,7 @@
+
+<resources>
+    <string name="app_name">MSB Eye Toggle</string>
+    <string name="amount_visible">22,450,000 VND</string>
+    <string name="amount_hidden">•••••••••</string>
+    <string name="toggle_desc">Ẩn/Hiện số tiền</string>
+</resources>

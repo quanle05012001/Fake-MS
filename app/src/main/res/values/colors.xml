@@ -1,0 +1,7 @@
+
+<resources>
+    <color name="msb_orange">#FF7A00</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="overlay_bg">#CCFFFFFF</color>
+</resources>
